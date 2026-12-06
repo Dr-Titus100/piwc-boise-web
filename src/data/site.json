@@ -1,0 +1,84 @@
+{
+  "name": "Church of Pentecost PIWC Boise",
+  "logoLine1": "CHURCH OF PENTECOST",
+  "logoLine2": "PIWC BOISE",
+  "logo": "assets/img/logo.svg",
+  "district": "The Church of Pentecost USA, Inc.",
+  "description": "The Church of Pentecost PIWC Boise. A Bible-believing, Holy Spirit-led church in Boise, Idaho. Join us for worship every Sunday at 10:00 AM.",
+  "address1": "Address coming soon",
+  "address2": "Boise, ID",
+  "mapQuery": "Boise, ID",
+  "phone": "",
+  "email": "",
+  "formEndpoint": "",
+  "giveUrl": "",
+  "serviceSummary": "We hold services on Sundays from 10:00 AM to 12:00 PM. Midweek service times will be posted soon.",
+  "social": {
+    "facebook": "https://www.facebook.com/p/The-Church-of-Pentecost-PIWC-Idaho-61586061481217/",
+    "instagram": "",
+    "youtube": "",
+    "tiktok": ""
+  },
+  "latestSermon": {
+    "title": "PIWC BOISE",
+    "url": "",
+    "image": "https://images.unsplash.com/photo-1579975096649-e773152b04cb?auto=format&fit=crop&w=1920&q=70"
+  },
+  "events": [
+    {
+      "slug": "sunday-service",
+      "title": "Weekly Sunday Service",
+      "when": "Every Sunday, 10:00 AM to 12:00 PM",
+      "where": "Church Venue",
+      "image": "https://images.unsplash.com/photo-1776091104217-02e3732a4a81?auto=format&fit=crop&w=900&q=70",
+      "body": [
+        "Our Sunday service brings the church family together for worship, praise and the preaching of God's word.",
+        "We begin with a time of singing and prayer, move into praise and then share the message from Scripture. Visitors are always welcome, and someone will be at the door to greet you."
+      ]
+    },
+    {
+      "slug": "bible-study",
+      "title": "Midweek Bible Study",
+      "when": "Day and time to be announced",
+      "where": "Contact us for details",
+      "image": "https://images.unsplash.com/photo-1635613105848-ae8c7e6f71fd?auto=format&fit=crop&w=900&q=70",
+      "body": [
+        "Join us during the week to study the Bible together, ask questions and grow in faith with other believers.",
+        "Each week we go through a passage or theme. You don't need to know the Bible well to come. Bring a Bible and a friend."
+      ]
+    },
+    {
+      "slug": "prayer-meeting",
+      "title": "Friday Prayer Meeting",
+      "when": "Day and time to be announced",
+      "where": "Church Venue",
+      "image": "https://images.unsplash.com/photo-1776091164403-ea8ffb00ed0f?auto=format&fit=crop&w=900&q=70",
+      "body": [
+        "A time set apart to pray together for our families, our church, our city and the nations.",
+        "Come with your prayer requests. We pray for one another and wait on God together."
+      ]
+    }
+  ],
+  "pastors": [
+    { "name": "Name coming soon", "role": "Senior Pastor", "bio": "Our pastor leads the congregation with care and teaches the word of God. A photo and short introduction will be added soon." },
+    { "name": "Name coming soon", "role": "First Lady", "bio": "She serves alongside our pastor and helps keep our church family warm and welcoming. A photo and short introduction will be added soon." }
+  ],
+  "leaders": [
+    { "name": "Name coming soon", "role": "Presiding Elder" },
+    { "name": "Name coming soon", "role": "Elder" },
+    { "name": "Name coming soon", "role": "Elder" },
+    { "name": "Name coming soon", "role": "Deacon" },
+    { "name": "Name coming soon", "role": "Deacon" },
+    { "name": "Name coming soon", "role": "Deaconess" }
+  ],
+  "sermons": [
+    { "title": "Sunday Service | PIWC Boise", "url": "", "image": "https://images.unsplash.com/photo-1740650511388-f693ce80016c?auto=format&fit=crop&w=800&q=70" },
+    { "title": "Friday Prayer Meeting | PIWC Boise", "url": "", "image": "https://images.unsplash.com/photo-1566328192048-48c4184ba5bd?auto=format&fit=crop&w=800&q=70" },
+    { "title": "Thanksgiving Service | PIWC Boise", "url": "", "image": "https://images.unsplash.com/photo-1655395698679-b3182e52038e?auto=format&fit=crop&w=800&q=70" },
+    { "title": "Sunday Service | PIWC Boise", "url": "", "image": "https://images.unsplash.com/photo-1589819517954-8b54f9158826?auto=format&fit=crop&w=800&q=70" },
+    { "title": "Bible Study | PIWC Boise", "url": "", "image": "https://images.unsplash.com/photo-1499051775559-dcb9f02d2107?auto=format&fit=crop&w=800&q=70" },
+    { "title": "Sunday Service | PIWC Boise", "url": "", "image": "https://images.unsplash.com/photo-1562707654-3c78830e3984?auto=format&fit=crop&w=800&q=70" },
+    { "title": "Worship Night | PIWC Boise", "url": "", "image": "https://images.unsplash.com/photo-1717278087570-ff81924fdc71?auto=format&fit=crop&w=800&q=70" },
+    { "title": "Friday Prayer Meeting | PIWC Boise", "url": "", "image": "https://images.unsplash.com/photo-1611761574166-781d3d9637e2?auto=format&fit=crop&w=800&q=70" }
+  ]
+}

@@ -1,0 +1,35 @@
+{{> top}}
+<h1 class="page-title">GIVE GENEROUSLY</h1>
+<section class="gray-band">
+  <div class="tiles wrap">
+    <div class="pair">
+      <div class="tile tile-white give-box">
+        <h2>Your Support Counts</h2>
+        <p>Your tithes and offerings support the work of the church in Boise: worship, outreach, missions and care for our members and neighbors. Thank you for giving.</p>
+        <form class="give-form" data-give-url="{{giveUrl}}">
+          <fieldset>
+            <legend>Frequency</legend>
+            <div class="choice-row">
+              <label><input type="radio" name="freq" value="one-time" checked><span>One time</span></label>
+              <label><input type="radio" name="freq" value="monthly"><span>Monthly</span></label>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend>Amount</legend>
+            <div class="choice-grid">
+              <label><input type="radio" name="amount" value="10"><span>$10</span></label>
+              <label><input type="radio" name="amount" value="50" checked><span>$50</span></label>
+              <label><input type="radio" name="amount" value="100"><span>$100</span></label>
+              <label><input type="radio" name="amount" value="200"><span>$200</span></label>
+              <label><input type="radio" name="amount" value="other"><span>Other</span></label>
+            </div>
+          </fieldset>
+          <button class="btn btn-navy btn-block" type="submit">Donate $50</button>
+          <p class="form-status" role="status"></p>
+        </form>
+      </div>
+      <img class="tile-img" src="https://images.unsplash.com/photo-1600288480699-0b0d8a456dd8?auto=format&fit=crop&w=1200&q=70" alt="People raising their hands in worship" loading="lazy">
+    </div>
+  </div>
+</section>
+{{> bottom}}

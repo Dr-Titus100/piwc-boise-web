@@ -1,0 +1,93 @@
+{{> top}}
+<section class="hero">
+  <img class="hero-bg" src="https://images.unsplash.com/photo-1770051669152-783f0332c844?auto=format&fit=crop&w=1920&q=70" alt="">
+  <div class="hero-arc" aria-hidden="true"></div>
+  <div class="hero-content">
+    <h1>WELCOME TO<br>CHURCH OF PENTECOST BOISE</h1>
+    <p>We are a Bible-believing, Holy Spirit-led church that helps you grow in faith, walk in purpose and meet God in a fresh way.</p>
+    <div class="hero-buttons">
+      <a class="btn btn-yellow" href="#contact">Contact Us</a>
+      <a class="btn btn-navy" href="{{root}}visit.html">Visit Us</a>
+    </div>
+  </div>
+  <div class="hero-social">{{social_icons}}</div>
+</section>
+
+<section class="intro wrap">
+  <h2>WHO WE ARE</h2>
+  <p>We are a Bible-believing, Holy Spirit, people and mission-oriented church.</p>
+  <p>At Church of Pentecost Boise, we exist to glorify God by nurturing believers, strengthening families and blessing our community through love, prayer and discipleship. We are a branch of <strong>{{district}}</strong>.</p>
+</section>
+
+<section class="tiles wrap">
+  <div class="pair">
+    <div class="tile tile-navy">
+      <h2 class="tile-title">OUR TENETS</h2>
+      <p>The foundational truths that shape our faith and practice.</p>
+      <p>Our tenets reflect what we hold dear as followers of Christ: the authority of Scripture, the power of the Holy Spirit, prayer, holiness, evangelism and the hope of Christ's second coming. These beliefs guide our worship, our teaching and our daily walk with God.</p>
+      <a class="btn btn-yellow btn-sm" href="{{root}}about.html#tenets">Read More</a>
+    </div>
+    <img class="tile-img" src="https://images.unsplash.com/photo-1626140675004-2cd3eeac9792?auto=format&fit=crop&w=1200&q=70" alt="An open Bible in warm light" loading="lazy">
+  </div>
+  <div class="pair">
+    <img class="tile-img" src="https://images.unsplash.com/photo-1490133961212-53d0e60a1f73?auto=format&fit=crop&w=1200&q=70" alt="A road stretching toward the horizon" loading="lazy">
+    <div class="tile tile-navy">
+      <h2 class="tile-title">OUR VISION</h2>
+      <p>To become a global Pentecostal church that is culturally relevant in vibrant evangelism, church planting, discipleship and holistic ministry.</p>
+      <a class="btn btn-yellow btn-sm" href="{{root}}about.html#vision">Read More</a>
+    </div>
+  </div>
+  <div class="pair">
+    <div class="tile tile-outline">
+      <h2 class="tile-title">OUR<br>MISSION</h2>
+      <p>To establish responsible and self-sustaining churches filled with committed, Spirit-filled Christians of character, who will impact their communities.</p>
+      <a class="btn btn-navy btn-sm" href="{{root}}about.html#mission">Read More</a>
+    </div>
+    <img class="tile-img" src="https://images.unsplash.com/photo-1723750599109-b5166aaa67b1?auto=format&fit=crop&w=1200&q=70" alt="People walking together at sunset" loading="lazy">
+  </div>
+  <div class="pair">
+    <img class="tile-img" src="https://images.unsplash.com/photo-1515746862372-dcead20d88fc?auto=format&fit=crop&w=1200&q=70" alt="A person on a path through sand dunes" loading="lazy">
+    <div class="tile tile-navy">
+      <h2 class="tile-title">CORE<br>VALUES</h2>
+      <p>Our core values say who we are as a faith community. We are committed to love, integrity, service, unity and spiritual growth.</p>
+      <a class="btn btn-yellow btn-sm" href="{{root}}about.html#values">Read More</a>
+    </div>
+  </div>
+</section>
+
+<section class="band"><h2>LATEST SERMON</h2></section>
+<a class="sermon-feature" href="{{latest_sermon_url}}" target="_blank" rel="noopener">
+  <img src="{{latest_sermon_image}}" alt="" loading="lazy">
+  <span class="sermon-feature-text">
+    <span class="sermon-feature-title">{{latest_sermon_title}}</span>
+    <span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M10 8l6 4-6 4z" fill="currentColor"/></svg>Play Video</span>
+  </span>
+</a>
+
+<section class="split">
+  <div class="split-text tile-outline">
+    <h2>OUR MINISTRIES</h2>
+    <p>We have the Women's Ministry, Men's Ministry, Youth, Children, Evangelism, Music and Media, and many more places where you can serve and connect.</p>
+    <a class="btn btn-navy btn-sm" href="{{root}}visit.html#join">Explore</a>
+  </div>
+  <img src="https://images.unsplash.com/photo-1566328192048-48c4184ba5bd?auto=format&fit=crop&w=1200&q=70" alt="Hands raised in worship" loading="lazy">
+</section>
+
+<section class="pastoral">
+  <div class="wrap pastoral-inner">
+    <img class="pastoral-photo" src="https://images.unsplash.com/photo-1562707654-3c78830e3984?auto=format&fit=crop&w=1400&q=70" alt="Church members gathered together" loading="lazy">
+    <div class="pastoral-card">
+      <h2>PASTORAL TEAM</h2>
+      <p>Meet our pastor and the leaders who serve the congregation of Church of Pentecost Boise. We are committed to sharing the message of God's love and grace.</p>
+      <a class="btn btn-navy" href="{{root}}leadership.html">Explore</a>
+    </div>
+    <a class="lets-talk" href="#contact" style="--talk-img:url('https://images.unsplash.com/photo-1655395698679-b3182e52038e?auto=format&fit=crop&w=900&q=70')">LET'S<br>TALK</a>
+  </div>
+</section>
+
+<section class="band"><h2>UPCOMING EVENTS</h2></section>
+<section class="events wrap-wide">{{events_cards}}
+</section>
+
+{{> contact}}
+{{> bottom}}
