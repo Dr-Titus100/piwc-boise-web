@@ -1,0 +1,12 @@
+{{> top}}
+<h1 class="page-title">SERMONS</h1>
+<p class="page-lead">Welcome to our sermon library. Here you can find sermons to encourage you and guide you in your walk with God. Feel free to watch them and share them with your friends and family.</p>
+<a class="sermon-feature" href="{{latest_sermon_url}}" target="_blank" rel="noopener">
+  <img src="{{latest_sermon_image}}" alt="">
+  <span class="sermon-feature-text">
+    <span class="sermon-feature-title">{{latest_sermon_title}}</span>
+    <span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M10 8l6 4-6 4z" fill="currentColor"/></svg>Play Video</span>
+  </span>
+</a>
+<section class="sermon-grid">{{sermons_grid}}</section>
+{{> bottom}}
