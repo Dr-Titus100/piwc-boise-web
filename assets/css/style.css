@@ -62,8 +62,6 @@ p { margin: 0 0 1em; }
 .hero p { font-size: clamp(16px, 1.6vw, 21px); max-width: 760px; margin: 0 auto 40px; }
 .hero-buttons { display: flex; gap: 22px; justify-content: center; flex-wrap: wrap; }
 .hero-buttons .btn { min-width: 132px; }
-.hero-social { position: absolute; z-index: 3; left: 9%; bottom: 28px; display: flex; gap: 14px; }
-.hero-social .social svg { width: 30px; height: 30px; fill: rgba(255,255,255,.85); }
 
 /* Intro */
 .intro { text-align: center; padding: 64px 20px 24px; }
@@ -358,7 +356,6 @@ h2.page-title:last-of-type { color: var(--ink); }
 }
 @media (max-width: 720px) {
   .hero { min-height: 520px; }
-  .hero-social { left: 50%; transform: translateX(-50%); }
   .tiles, .split, .contact-grid { grid-template-columns: 1fr; }
   .tile { padding: 50px 28px; min-height: 0; }
   /* On phones, show each text tile before its picture. */
