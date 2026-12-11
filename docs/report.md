@@ -62,20 +62,34 @@ I wrote the Boise text based on Buffalo's wording. The vision and mission statem
 
 | Item | Now shows | Where to change it |
 |---|---|---|
-| Street address | "Address coming soon, Boise, ID" | `src/data/site.json`: `address1`, `address2`, `mapQuery` |
-| Phone | "Phone number coming soon" | `site.json`: `phone` |
+| Phone | "Phone coming soon" (top bar and contact section) | `site.json`: `phone` |
 | Email | "Email coming soon" | `site.json`: `email` |
 | Logo | A drawn stand-in for the emblem | Save the official emblem as `assets/img/logo.png` and set `logo` in `site.json` |
 | Photos | Free Unsplash photos | Save photos in `assets/img/` and point the pages at them |
 | Pastor and leaders | "Name coming soon" with an outline | `site.json`: `pastors` and `leaders` |
 | Bible study and prayer meeting times | "Day and time to be announced" | `site.json`: `events` |
 | Sermon videos | Link to Facebook | `site.json`: `latestSermon` and `sermons` (YouTube links) |
-| Instagram, YouTube, TikTok | Hidden until added | `site.json`: `social` |
+| X (Twitter), Instagram, YouTube | Faded icons in the top bar, hidden in the footer | `site.json`: `social` |
+| Ministry and Media photos | Free Unsplash photos | `site.json`: `ministries` and `media` |
 | Contact form | Says the form is coming soon | `site.json`: `formEndpoint` (see below) |
 | Online giving | Says giving is coming soon | `site.json`: `giveUrl` |
-| Tenets text | A short summary | Confirm against the official Church of Pentecost tenets |
+| Scripture references in the tenets | Copied from copusa.org, with a few garbled ones fixed | Check the list in "December update" below |
 
 About the logo: I couldn't download the emblem from the Buffalo site, so the header shows a simple drawing in the same navy ring style. Please send the official emblem file as a PNG or SVG, ideally from the church's national office or media team.
+
+## December update
+
+Changes made after looking at https://www.copusa.org/:
+
+- The address is now 7646 Lemhi St. #2, Boise, ID 83705, on every page and on the map.
+- The About page carries the national church's Who We Are, mission, vision, all 11 tenets and all 12 core values. The home page tiles use the same wording. The text lives in `src/data/beliefs.json`.
+- New Ministries page with Evangelism, Youth, Women, Men, Children and Chaplaincy, using the national church's descriptions.
+- New Media page with a photo grid and filters for Sunday Services, Prayer Meetings, Youth and Outreach.
+- Every page except Home has a dark contact bar at the top: phone, email, address, a search box and social icons. The search box opens a search results page.
+- The menu now marks the current page with a line under its name.
+- The contact section and footer at the bottom are unchanged.
+
+Some Bible references on copusa.org looked garbled, so I used the reference that fits the text. Please check these: 1 Corinthians 15:3-8, John 20:28, Romans 4:25, 2 Timothy 4:1, 1 Corinthians 7:1-2, Philippians 2:6-11, 2 Timothy 3:16-17, and for Divine Healing 2 Kings 20:7, Matthew 8:17, Luke 10:34 and Colossians 4:14.
 
 ## How the site is built
 

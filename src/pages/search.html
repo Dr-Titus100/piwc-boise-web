@@ -1,0 +1,12 @@
+{{> top}}
+<section class="search-page wrap">
+  <h1 class="page-title">SEARCH</h1>
+  <form class="search-form" action="search.html" role="search">
+    <label class="sr-only" for="q">Search this site</label>
+    <input id="q" name="q" type="search" placeholder="Search the website">
+    <button class="btn btn-navy" type="submit">Search</button>
+  </form>
+  <p class="search-status" role="status"></p>
+  <ol class="search-results" data-index="{{root}}search-index.json"></ol>
+</section>
+{{> bottom}}
