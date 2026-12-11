@@ -3,19 +3,20 @@
   "logoLine1": "CHURCH OF PENTECOST",
   "logoLine2": "PIWC BOISE",
   "logo": "assets/img/logo.svg",
-  "district": "The Church of Pentecost USA, Inc.",
-  "description": "The Church of Pentecost PIWC Boise. A Bible-believing, Holy Spirit-led church in Boise, Idaho. Join us for worship every Sunday at 10:00 AM.",
-  "address1": "Address coming soon",
-  "address2": "Boise, ID",
-  "mapQuery": "Boise, ID",
+  "district": "The Church of Pentecost, USA Inc.",
+  "description": "The Church of Pentecost PIWC Boise. A Bible-believing, Holy Spirit-led church at 7646 Lemhi St. #2, Boise, Idaho. Join us for worship every Sunday at 10:00 AM.",
+  "address1": "7646 Lemhi St. #2",
+  "address2": "Boise, ID 83705",
+  "mapQuery": "7646 Lemhi St #2, Boise, ID 83705",
   "phone": "",
   "email": "",
   "formEndpoint": "",
   "giveUrl": "",
   "serviceSummary": "We hold services on Sundays from 10:00 AM to 12:00 PM. Midweek service times will be posted soon.",
   "social": {
-    "facebook": "https://www.facebook.com/p/The-Church-of-Pentecost-PIWC-Idaho-61586061481217/",
+    "twitter": "",
     "instagram": "",
+    "facebook": "https://www.facebook.com/p/The-Church-of-Pentecost-PIWC-Idaho-61586061481217/",
     "youtube": "",
     "tiktok": ""
   },
@@ -60,25 +61,230 @@
     }
   ],
   "pastors": [
-    { "name": "Name coming soon", "role": "Senior Pastor", "bio": "Our pastor leads the congregation with care and teaches the word of God. A photo and short introduction will be added soon." },
-    { "name": "Name coming soon", "role": "First Lady", "bio": "She serves alongside our pastor and helps keep our church family warm and welcoming. A photo and short introduction will be added soon." }
+    {
+      "name": "Name coming soon",
+      "role": "Senior Pastor",
+      "bio": "Our pastor leads the congregation with care and teaches the word of God. A photo and short introduction will be added soon."
+    },
+    {
+      "name": "Name coming soon",
+      "role": "First Lady",
+      "bio": "She serves alongside our pastor and helps keep our church family warm and welcoming. A photo and short introduction will be added soon."
+    }
   ],
   "leaders": [
-    { "name": "Name coming soon", "role": "Presiding Elder" },
-    { "name": "Name coming soon", "role": "Elder" },
-    { "name": "Name coming soon", "role": "Elder" },
-    { "name": "Name coming soon", "role": "Deacon" },
-    { "name": "Name coming soon", "role": "Deacon" },
-    { "name": "Name coming soon", "role": "Deaconess" }
+    {
+      "name": "Name coming soon",
+      "role": "Presiding Elder"
+    },
+    {
+      "name": "Name coming soon",
+      "role": "Elder"
+    },
+    {
+      "name": "Name coming soon",
+      "role": "Elder"
+    },
+    {
+      "name": "Name coming soon",
+      "role": "Deacon"
+    },
+    {
+      "name": "Name coming soon",
+      "role": "Deacon"
+    },
+    {
+      "name": "Name coming soon",
+      "role": "Deaconess"
+    }
   ],
   "sermons": [
-    { "title": "Sunday Service | PIWC Boise", "url": "", "image": "https://images.unsplash.com/photo-1740650511388-f693ce80016c?auto=format&fit=crop&w=800&q=70" },
-    { "title": "Friday Prayer Meeting | PIWC Boise", "url": "", "image": "https://images.unsplash.com/photo-1566328192048-48c4184ba5bd?auto=format&fit=crop&w=800&q=70" },
-    { "title": "Thanksgiving Service | PIWC Boise", "url": "", "image": "https://images.unsplash.com/photo-1655395698679-b3182e52038e?auto=format&fit=crop&w=800&q=70" },
-    { "title": "Sunday Service | PIWC Boise", "url": "", "image": "https://images.unsplash.com/photo-1589819517954-8b54f9158826?auto=format&fit=crop&w=800&q=70" },
-    { "title": "Bible Study | PIWC Boise", "url": "", "image": "https://images.unsplash.com/photo-1499051775559-dcb9f02d2107?auto=format&fit=crop&w=800&q=70" },
-    { "title": "Sunday Service | PIWC Boise", "url": "", "image": "https://images.unsplash.com/photo-1562707654-3c78830e3984?auto=format&fit=crop&w=800&q=70" },
-    { "title": "Worship Night | PIWC Boise", "url": "", "image": "https://images.unsplash.com/photo-1717278087570-ff81924fdc71?auto=format&fit=crop&w=800&q=70" },
-    { "title": "Friday Prayer Meeting | PIWC Boise", "url": "", "image": "https://images.unsplash.com/photo-1611761574166-781d3d9637e2?auto=format&fit=crop&w=800&q=70" }
+    {
+      "title": "Sunday Service | PIWC Boise",
+      "url": "",
+      "image": "https://images.unsplash.com/photo-1740650511388-f693ce80016c?auto=format&fit=crop&w=800&q=70"
+    },
+    {
+      "title": "Friday Prayer Meeting | PIWC Boise",
+      "url": "",
+      "image": "https://images.unsplash.com/photo-1566328192048-48c4184ba5bd?auto=format&fit=crop&w=800&q=70"
+    },
+    {
+      "title": "Thanksgiving Service | PIWC Boise",
+      "url": "",
+      "image": "https://images.unsplash.com/photo-1655395698679-b3182e52038e?auto=format&fit=crop&w=800&q=70"
+    },
+    {
+      "title": "Sunday Service | PIWC Boise",
+      "url": "",
+      "image": "https://images.unsplash.com/photo-1589819517954-8b54f9158826?auto=format&fit=crop&w=800&q=70"
+    },
+    {
+      "title": "Bible Study | PIWC Boise",
+      "url": "",
+      "image": "https://images.unsplash.com/photo-1499051775559-dcb9f02d2107?auto=format&fit=crop&w=800&q=70"
+    },
+    {
+      "title": "Sunday Service | PIWC Boise",
+      "url": "",
+      "image": "https://images.unsplash.com/photo-1562707654-3c78830e3984?auto=format&fit=crop&w=800&q=70"
+    },
+    {
+      "title": "Worship Night | PIWC Boise",
+      "url": "",
+      "image": "https://images.unsplash.com/photo-1717278087570-ff81924fdc71?auto=format&fit=crop&w=800&q=70"
+    },
+    {
+      "title": "Friday Prayer Meeting | PIWC Boise",
+      "url": "",
+      "image": "https://images.unsplash.com/photo-1611761574166-781d3d9637e2?auto=format&fit=crop&w=800&q=70"
+    }
+  ],
+  "ministries": [
+    {
+      "id": "evangelism",
+      "title": "Evangelism Ministry",
+      "dark": false,
+      "photos": [
+        "https://images.unsplash.com/photo-1611761574166-781d3d9637e2?auto=format&fit=crop&w=700&h=1100&q=70",
+        "https://images.unsplash.com/photo-1768812151241-ff5fe8e74084?auto=format&fit=crop&w=700&h=1100&q=70",
+        "https://images.unsplash.com/photo-1582244587252-2b6bbc821bce?auto=format&fit=crop&w=700&h=1100&q=70"
+      ],
+      "body": [
+        "The Evangelism Ministry is the evangelistic wing of the church. It draws its membership from among members of the church with no restrictions on gender or age. The Evangelism Ministry has the primary responsibility of training members for soul winning and evangelistic activities, raising new converts and preparing them for church membership. The Evangelism Ministry operates at the National, Regional/Area, District and Local Assemblies. The main function of the movement is making and building up new converts until they are enabled to obey all the commandments of Jesus."
+      ]
+    },
+    {
+      "id": "youth",
+      "title": "Youth Directorate",
+      "dark": false,
+      "photos": [
+        "https://images.unsplash.com/photo-1769755411779-e4c43e7b7742?auto=format&fit=crop&w=700&h=1100&q=70",
+        "https://images.unsplash.com/photo-1717278087570-ff81924fdc71?auto=format&fit=crop&w=700&h=1100&q=70",
+        "https://images.unsplash.com/photo-1662965792297-3a1ed29248d4?auto=format&fit=crop&w=700&h=1100&q=70",
+        "https://images.unsplash.com/photo-1740650511388-f693ce80016c?auto=format&fit=crop&w=700&h=1100&q=70"
+      ],
+      "body": [
+        "The Youth ministry serves the spiritual needs of individuals between the ages of thirteen to nineteen (13-19) years. The church recognizes the youth as the future leaders of the church and society. There is, therefore, the need for them to be grounded firmly in the service of the Lord."
+      ],
+      "link": {
+        "label": "Go to Youth Website",
+        "url": "https://home.youthpensausa.org/"
+      }
+    },
+    {
+      "id": "women",
+      "title": "Women's Ministry",
+      "dark": true,
+      "photos": [
+        "https://images.unsplash.com/photo-1750284743518-43fab73cca20?auto=format&fit=crop&w=700&h=1100&q=70",
+        "https://images.unsplash.com/photo-1775400713633-e4b2b3577fb7?auto=format&fit=crop&w=700&h=1100&q=70",
+        "https://images.unsplash.com/photo-1776091104217-02e3732a4a81?auto=format&fit=crop&w=700&h=1100&q=70"
+      ],
+      "body": [
+        "The Women’s Ministry is purposely for the women in the church. Every female in the church over the age of sixteen years is considered a member of this ministry. The main objectives of the ministry are to:"
+      ],
+      "list": [
+        "Encourage the women to build strong prayer lives",
+        "Improve their spiritual and family lives to be able to function as good wives and mothers",
+        "Set good examples as Christian women for society",
+        "Pray for the church and its leaders"
+      ]
+    },
+    {
+      "id": "men",
+      "title": "Pentecost Men's Ministry",
+      "dark": false,
+      "photos": [
+        "https://images.unsplash.com/photo-1562707654-3c78830e3984?auto=format&fit=crop&w=700&h=1100&q=70",
+        "https://images.unsplash.com/photo-1589819517954-8b54f9158826?auto=format&fit=crop&w=700&h=1100&q=70",
+        "https://images.unsplash.com/photo-1600288480699-0b0d8a456dd8?auto=format&fit=crop&w=700&h=1100&q=70"
+      ],
+      "body": [
+        "The Men’s Ministry is a wing of The Church of Pentecost named the Pentecost Men’s Ministry (PEMEM) established by the international Executive Council in 1997 to cater for the interest of all men in the church and to provide a forum for gathering and teaching the Church’s male population in all aspects of Christian life. The ministry organizes seminars, workshops, lectures and symposia on all aspects of life including: Marriage enrichment, husbands’ responsibilities at home, child care and education, business management and techniques, leadership and responsibility in the Church and the State, current affairs at both national and international levels, the teaching of basic principles of domestic law and other specialized men-related ministries."
+      ]
+    },
+    {
+      "id": "children",
+      "title": "Children's Ministry",
+      "dark": true,
+      "photos": [
+        "https://images.unsplash.com/photo-1655395698679-b3182e52038e?auto=format&fit=crop&w=700&h=1100&q=70",
+        "https://images.unsplash.com/photo-1713552108041-cbf96f4e2318?auto=format&fit=crop&w=700&h=1100&q=70",
+        "https://images.unsplash.com/photo-1763896877724-b73d1ef2dc69?auto=format&fit=crop&w=700&h=1100&q=70"
+      ],
+      "body": [
+        "The Children’s Ministry is devoted to ministering to the spiritual as well as the physical and emotional needs of the children in the church. Bible lessons tailored to the needs of children are prepared and administered by the leaders of the movement on Sunday mornings during the Sunday school session. Any child under the age of thirteen years is welcome to be part of this ministry. The main aim of the Children’s Ministry is to “Train up the children in the way of the Lord so that when they are old, they will not depart from it. Our ultimate mission is to win the world for Christ through the propagation of the gospel to the utmost part of the earth.”"
+      ]
+    },
+    {
+      "id": "chaplaincy",
+      "title": "Chaplaincy Ministry",
+      "dark": false,
+      "photos": [
+        "https://images.unsplash.com/photo-1626140675004-2cd3eeac9792?auto=format&fit=crop&w=700&h=1100&q=70",
+        "https://images.unsplash.com/photo-1769794370990-614f765fa360?auto=format&fit=crop&w=700&h=1100&q=70",
+        "https://images.unsplash.com/photo-1499051775559-dcb9f02d2107?auto=format&fit=crop&w=700&h=1100&q=70"
+      ],
+      "body": [
+        "In line with the Church’s vision of “Possessing the Nations” through Chaplaincy, The Church of Pentecost USA will make concerted efforts to promote godliness and the use of Godly principles in serving all spheres of society. The Church’s Chaplaincy practice will provide a presence as ambassadors of Christ and will look up to Christian chaplains for spiritual care. The roles of our Chaplains will be supportive, serving as counselors and guides for the psychosocial, spiritual, and emotional care. The Chaplains’ primary obligation is to the patient. Chaplains will also come into contact with the patient’s family and be able to respond to their needs as required.",
+        "There are currently many Chaplains serving from different religious backgrounds. There are, however, not many in the Christian faith who have an intentional and missional impulse to point their patients to God when the occasion demands it within the permissible legal framework. For instance, in some establishments rules that govern such institutions may prohibit Chaplains from evangelizing patients. The need to fill this vacuum is dire; it is imperative that we as a church, fulfill that calling!"
+      ]
+    }
+  ],
+  "mediaHero": [
+    "https://images.unsplash.com/photo-1579975096649-e773152b04cb?auto=format&fit=crop&w=900&q=70",
+    "https://images.unsplash.com/photo-1717278087570-ff81924fdc71?auto=format&fit=crop&w=900&q=70",
+    "https://images.unsplash.com/photo-1776091164403-ea8ffb00ed0f?auto=format&fit=crop&w=900&q=70"
+  ],
+  "media": [
+    {
+      "cat": "Sunday Services",
+      "image": "https://images.unsplash.com/photo-1776091104217-02e3732a4a81?auto=format&fit=crop&w=900&q=70"
+    },
+    {
+      "cat": "Sunday Services",
+      "image": "https://images.unsplash.com/photo-1589819517954-8b54f9158826?auto=format&fit=crop&w=900&q=70"
+    },
+    {
+      "cat": "Prayer Meetings",
+      "image": "https://images.unsplash.com/photo-1776091164403-ea8ffb00ed0f?auto=format&fit=crop&w=900&q=70"
+    },
+    {
+      "cat": "Prayer Meetings",
+      "image": "https://images.unsplash.com/photo-1566328192048-48c4184ba5bd?auto=format&fit=crop&w=900&q=70"
+    },
+    {
+      "cat": "Youth",
+      "image": "https://images.unsplash.com/photo-1769755411779-e4c43e7b7742?auto=format&fit=crop&w=900&q=70"
+    },
+    {
+      "cat": "Youth",
+      "image": "https://images.unsplash.com/photo-1740650511388-f693ce80016c?auto=format&fit=crop&w=900&q=70"
+    },
+    {
+      "cat": "Outreach",
+      "image": "https://images.unsplash.com/photo-1723750599109-b5166aaa67b1?auto=format&fit=crop&w=900&q=70"
+    },
+    {
+      "cat": "Outreach",
+      "image": "https://images.unsplash.com/photo-1611761574166-781d3d9637e2?auto=format&fit=crop&w=900&q=70"
+    },
+    {
+      "cat": "Sunday Services",
+      "image": "https://images.unsplash.com/photo-1562707654-3c78830e3984?auto=format&fit=crop&w=900&q=70"
+    },
+    {
+      "cat": "Youth",
+      "image": "https://images.unsplash.com/photo-1662965792297-3a1ed29248d4?auto=format&fit=crop&w=900&q=70"
+    },
+    {
+      "cat": "Prayer Meetings",
+      "image": "https://images.unsplash.com/photo-1775400713633-e4b2b3577fb7?auto=format&fit=crop&w=900&q=70"
+    },
+    {
+      "cat": "Outreach",
+      "image": "https://images.unsplash.com/photo-1750284743518-43fab73cca20?auto=format&fit=crop&w=900&q=70"
+    }
   ]
 }

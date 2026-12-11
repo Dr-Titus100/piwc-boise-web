@@ -57,4 +57,55 @@
     });
     update();
   });
+  // Search box in the contact bar: the icon opens the box, and a second click searches.
+  document.querySelectorAll(".topbar-search").forEach(function (form) {
+    var input = form.querySelector("input");
+    var toggle = form.querySelector(".search-toggle");
+    toggle.addEventListener("click", function () {
+      if (form.classList.contains("open") && input.value.trim()) { form.submit(); return; }
+      var open = form.classList.toggle("open");
+      toggle.setAttribute("aria-expanded", open ? "true" : "false");
+      if (open) input.focus();
+    });
+  });
+
+  // Search results page.
+  var results = document.querySelector(".search-results");
+  if (results) {
+    var q = (new URLSearchParams(location.search).get("q") || "").trim();
+    var status = document.querySelector(".search-status");
+    document.getElementById("q").value = q;
+    if (q) {
+      fetch(results.dataset.index).then(function (r) { return r.json(); }).then(function (pages) {
+        var words = q.toLowerCase().split(/\s+/);
+        var hits = pages.filter(function (p) {
+          var hay = (p.title + " " + p.text).toLowerCase();
+          return words.every(function (w) { return hay.indexOf(w) !== -1; });
+        });
+        status.textContent = hits.length ? hits.length + (hits.length === 1 ? " page" : " pages") + " found for \u201c" + q + "\u201d" : "No pages found for \u201c" + q + "\u201d";
+        hits.forEach(function (p) {
+          var i = p.text.toLowerCase().indexOf(words[0]);
+          var start = Math.max(0, i - 80);
+          var snippet = (start ? "\u2026" : "") + p.text.slice(start, start + 220) + "\u2026";
+          var li = document.createElement("li");
+          var a = document.createElement("a");
+          a.href = p.url; a.textContent = p.title;
+          var para = document.createElement("p");
+          para.textContent = snippet;
+          li.appendChild(a); li.appendChild(para); results.appendChild(li);
+        });
+      });
+    }
+  }
+
+  // Media page filters.
+  var tabs = document.querySelectorAll(".media-tabs button");
+  tabs.forEach(function (tab) {
+    tab.addEventListener("click", function () {
+      tabs.forEach(function (t) { t.classList.toggle("active", t === tab); });
+      document.querySelectorAll(".media-grid figure").forEach(function (f) {
+        f.hidden = tab.dataset.cat !== "all" && f.dataset.cat !== tab.dataset.cat;
+      });
+    });
+  });
 })();
