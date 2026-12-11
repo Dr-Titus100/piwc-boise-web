@@ -89,6 +89,7 @@ Changes made after looking at https://www.copusa.org/:
 - The header, footer and browser tab now use the official church emblem (`assets/img/logo.png`).
 - The footer follows the copusa.org layout: logo, "We are a Bible-believing church.", X, Instagram, Facebook and YouTube icons, then Quick Links, Other Links (PBS, COP USA and COP HQ websites) and Get In Touch. The legal links sit in a white bar at the bottom.
 - The contact section no longer shows social icons.
+- A Brief History of The Church of Pentecost, with the photo of Pastor James McKeown and his wife, sits on the About page. The home page has a short version with a Read More link. The text lives in `src/data/beliefs.json`.
 
 Some Bible references on copusa.org looked garbled, so I used the reference that fits the text. Please check these: 1 Corinthians 15:3-8, John 20:28, Romans 4:25, 2 Timothy 4:1, 1 Corinthians 7:1-2, Philippians 2:6-11, 2 Timothy 3:16-17, and for Divine Healing 2 Kings 20:7, Matthew 8:17, Luke 10:34 and Colossians 4:14.
 

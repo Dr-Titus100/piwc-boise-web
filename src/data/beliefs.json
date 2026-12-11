@@ -5,30 +5,153 @@
   "tenetsSummary": "It forms the basics of the Christian doctrine. Once you get it right, you will be able to grow in the Christian faith.",
   "coreValuesSummary": "We believe in Evangelism, Discipleship, Ministry Excellence, Prayer, Ministry of the Holy Spirit, Leadership Development, Church Culture, Tithes and Offering, Social Activities, Holiness of Members and Officers, Constant Bible Teaching and Church Discipline.",
   "tenets": [
-    ["The Bible", "We believe in the divine inspiration and authority of the Holy Scriptures. We believe that the Bible is infallible in its declaration, final in its authority, all-sufficient in its provisions and comprehensive in its sufficiency (2 Timothy 3:16; 2 Peter 1:21)."],
-    ["The One True God", "We believe in the existence of the One True God, Elohim, Maker of the whole universe; indefinable, but revealed as Triune Godhead (Father, Son and Holy Spirit), One in nature, essence and attributes; Omniscient, Omnipotent and Omnipresent (Genesis 1:1; Matthew 3:16-17; 28:19; 2 Corinthians 13:14)."],
-    ["The Depraved Nature of Humanity", "We believe that “all have sinned and come short of the glory of God” (Genesis 3:1-19; Isaiah 53:6; Romans 3:23), and are subject to eternal punishment (Matthew 13:41, 42; Romans 6:23), and need Repentance (Acts 2:38; Matthew 4:17; Acts 20:21) and Regeneration (John 3:3, 5; Titus 3:5)."],
-    ["The Savior", "We believe that humanity’s need of a Savior has been met in the person of Jesus Christ (Matthew 1:21; John 4:42; Acts 2:36; Ephesians 5:23; Philippians 2:6-11), because of His Deity (Isaiah 9:6; John 1:1; John 20:28; Romans 9:5; Titus 2:13, 14), Virgin Birth (Isaiah 7:14; Matthew 1:18; Luke 1:25-27), Sinless Life (John 8:46; Hebrews 4:15; 2 Corinthians 5:21), Atoning Death (Romans 3:25; Hebrews 9:22; 1 John 2:2), Resurrection (Matthew 28:5-7; Acts 2:24; Acts 2:36; Acts 10:39, 40; 1 Corinthians 15:3-8) and Ascension (Acts 1:9-11; Acts 2:33-36), His Abiding Intercession (Romans 8:34; Hebrews 7:25) and His Second Coming to judge the living and the dead (Acts 1:11; Acts 10:42; 1 Thessalonians 4:16-18; 2 Timothy 4:1; Revelation 22:12, 20)."],
-    ["Repentance, Justification and Sanctification", "We believe all humanity have to repent of and confess their sins before God (Luke 15:7; Acts 2:38; Acts 3:19; Acts 17:30), and believe in the vicarious death of Jesus Christ to be justified before God (Romans 4:25; Romans 5:1). We believe in the sanctification of the believer through the working of the Holy Spirit (1 Corinthians 1:30; 1 Corinthians 6:11) and in God’s gift of eternal life to the believer (John 17:2, 3; John 10:27; Romans 6:23b; 1 John 5:11-13)."],
-    ["The Ordinances of Baptism and the Lord’s Supper", "We believe in the ordinance of Baptism by immersion as a testimony of a convert who has attained a responsible age of about 13 years (Matthew 3:16; Matthew 28:19; Mark 1:9, 10; Mark 16:16; Acts 2:38). Infants and children are not baptized but are dedicated to the Lord (Mark 10:13-16; Luke 2:22-24, 34). We believe in the ordinance of the Lord’s Supper or Holy Communion, which should be partaken by all members who are in full fellowship (Luke 22:19-20; Acts 20:7; 1 Corinthians 11:23-33)."],
-    ["Baptism, Gifts and Fruits of the Holy Spirit", "We believe in the baptism of the Holy Spirit for believers with signs following; also in the operation of the gifts and the fruit of the Holy Spirit in the lives of believers (Mark 16:17; Acts 2:4; 1 Corinthians 12:8-11; Galatians 5:22-23)."],
-    ["Tithes and Offering", "We believe in tithing and in the giving of free-will offerings towards the cause of carrying forward the Kingdom of God. We believe that God blesses a cheerful giver (Genesis 14:18-20; 28:20-22; Malachi 3:6-10; Matthew 23:23; Acts 20:35; 1 Corinthians 16:1-3; 2 Corinthians 9:1-9)."],
-    ["Divine Healing", "We believe that the healing of sickness and disease is provided for God’s people in the atonement. The Church is, however, not opposed to soliciting the help of qualified medical practitioners (2 Kings 20:7; Matthew 8:17; Luke 10:34; Colossians 4:14)."],
-    ["The Second Coming and the Next Life", "We believe in the Second Coming of Christ and the Resurrection of the dead, both the saved and the unsaved: they that are saved, to the resurrection of life, and the unsaved, to the resurrection of damnation (Mark 13:26; Daniel 12:2; John 5:28-29; Acts 1:11; 10:42; Romans 2:7-11; 6:23)."],
-    ["Marriage and Family", "We believe in the institution of marriage as a union established and ordained by God for the lifelong, intimate relationship between a man as husband and a woman as wife as biologically defined at birth. We believe that God instituted marriage primarily for mutual help, fellowship and comfort that one ought to have for the other and for honorable procreation of children, and their training in love, obedience to the Lord and responsible citizenship (Genesis 2:18, 21-25; Matthew 19:4-6; 1 Corinthians 7:1-2)."]
+    [
+      "The Bible",
+      "We believe in the divine inspiration and authority of the Holy Scriptures. We believe that the Bible is infallible in its declaration, final in its authority, all-sufficient in its provisions and comprehensive in its sufficiency (2 Timothy 3:16; 2 Peter 1:21)."
+    ],
+    [
+      "The One True God",
+      "We believe in the existence of the One True God, Elohim, Maker of the whole universe; indefinable, but revealed as Triune Godhead (Father, Son and Holy Spirit), One in nature, essence and attributes; Omniscient, Omnipotent and Omnipresent (Genesis 1:1; Matthew 3:16-17; 28:19; 2 Corinthians 13:14)."
+    ],
+    [
+      "The Depraved Nature of Humanity",
+      "We believe that “all have sinned and come short of the glory of God” (Genesis 3:1-19; Isaiah 53:6; Romans 3:23), and are subject to eternal punishment (Matthew 13:41, 42; Romans 6:23), and need Repentance (Acts 2:38; Matthew 4:17; Acts 20:21) and Regeneration (John 3:3, 5; Titus 3:5)."
+    ],
+    [
+      "The Savior",
+      "We believe that humanity’s need of a Savior has been met in the person of Jesus Christ (Matthew 1:21; John 4:42; Acts 2:36; Ephesians 5:23; Philippians 2:6-11), because of His Deity (Isaiah 9:6; John 1:1; John 20:28; Romans 9:5; Titus 2:13, 14), Virgin Birth (Isaiah 7:14; Matthew 1:18; Luke 1:25-27), Sinless Life (John 8:46; Hebrews 4:15; 2 Corinthians 5:21), Atoning Death (Romans 3:25; Hebrews 9:22; 1 John 2:2), Resurrection (Matthew 28:5-7; Acts 2:24; Acts 2:36; Acts 10:39, 40; 1 Corinthians 15:3-8) and Ascension (Acts 1:9-11; Acts 2:33-36), His Abiding Intercession (Romans 8:34; Hebrews 7:25) and His Second Coming to judge the living and the dead (Acts 1:11; Acts 10:42; 1 Thessalonians 4:16-18; 2 Timothy 4:1; Revelation 22:12, 20)."
+    ],
+    [
+      "Repentance, Justification and Sanctification",
+      "We believe all humanity have to repent of and confess their sins before God (Luke 15:7; Acts 2:38; Acts 3:19; Acts 17:30), and believe in the vicarious death of Jesus Christ to be justified before God (Romans 4:25; Romans 5:1). We believe in the sanctification of the believer through the working of the Holy Spirit (1 Corinthians 1:30; 1 Corinthians 6:11) and in God’s gift of eternal life to the believer (John 17:2, 3; John 10:27; Romans 6:23b; 1 John 5:11-13)."
+    ],
+    [
+      "The Ordinances of Baptism and the Lord’s Supper",
+      "We believe in the ordinance of Baptism by immersion as a testimony of a convert who has attained a responsible age of about 13 years (Matthew 3:16; Matthew 28:19; Mark 1:9, 10; Mark 16:16; Acts 2:38). Infants and children are not baptized but are dedicated to the Lord (Mark 10:13-16; Luke 2:22-24, 34). We believe in the ordinance of the Lord’s Supper or Holy Communion, which should be partaken by all members who are in full fellowship (Luke 22:19-20; Acts 20:7; 1 Corinthians 11:23-33)."
+    ],
+    [
+      "Baptism, Gifts and Fruits of the Holy Spirit",
+      "We believe in the baptism of the Holy Spirit for believers with signs following; also in the operation of the gifts and the fruit of the Holy Spirit in the lives of believers (Mark 16:17; Acts 2:4; 1 Corinthians 12:8-11; Galatians 5:22-23)."
+    ],
+    [
+      "Tithes and Offering",
+      "We believe in tithing and in the giving of free-will offerings towards the cause of carrying forward the Kingdom of God. We believe that God blesses a cheerful giver (Genesis 14:18-20; 28:20-22; Malachi 3:6-10; Matthew 23:23; Acts 20:35; 1 Corinthians 16:1-3; 2 Corinthians 9:1-9)."
+    ],
+    [
+      "Divine Healing",
+      "We believe that the healing of sickness and disease is provided for God’s people in the atonement. The Church is, however, not opposed to soliciting the help of qualified medical practitioners (2 Kings 20:7; Matthew 8:17; Luke 10:34; Colossians 4:14)."
+    ],
+    [
+      "The Second Coming and the Next Life",
+      "We believe in the Second Coming of Christ and the Resurrection of the dead, both the saved and the unsaved: they that are saved, to the resurrection of life, and the unsaved, to the resurrection of damnation (Mark 13:26; Daniel 12:2; John 5:28-29; Acts 1:11; 10:42; Romans 2:7-11; 6:23)."
+    ],
+    [
+      "Marriage and Family",
+      "We believe in the institution of marriage as a union established and ordained by God for the lifelong, intimate relationship between a man as husband and a woman as wife as biologically defined at birth. We believe that God instituted marriage primarily for mutual help, fellowship and comfort that one ought to have for the other and for honorable procreation of children, and their training in love, obedience to the Lord and responsible citizenship (Genesis 2:18, 21-25; Matthew 19:4-6; 1 Corinthians 7:1-2)."
+    ]
   ],
   "coreValues": [
-    ["Evangelism", ["It is the presentation of Jesus Christ in the power of the Holy Spirit with the view that people will come and trust Jesus as Saviour and Lord and serve him in the fellowship of the Church. Evangelism is the responsibility of every Church member. It is the prime duty of every believer to share his/her faith after conversion. The scope of evangelism initially began in Ghana, extending to Africa and to the whole world. Evangelism is mission-oriented; farmers, women, artisans, fishermen, intellectuals, etc. go out into other countries, preach Christ, open churches and call in ministry to pastors. Besides, as was the practice of the founder, Pastor James McKeown, we respond to calls to missions as led by the Spirit of the Lord."]],
-    ["Discipleship", ["Discipleship is training believers to be like Christ. The emphasis is on holiness, righteousness, faithfulness, honesty, sincerity, humility, prayerfulness and the leading of disciplined and responsible lives. This is done at the level of individuals, where every member takes responsibility to disciple their new converts, as well as through church/corporate based systematic teaching, and on the job training.", "This teaching emphasizes the four-square gospel, which is Christ-centered: i.e. Jesus the Saviour, Healer, Baptizer and Soon Coming King; the Tenets of the Church; Bible reading/study and scripture memorization and application of the word to life situations."]],
-    ["Ministry Excellence", ["We seek to honor God who gave His best (the Saviour) by maintaining a high standard of excellence in all our ministries and activities (Colossians 3:23-24)."]],
-    ["Prayer", ["Some of the normal practices are regular prayer for the Holy Spirit baptism with initial evidence of speaking in tongues. Emphasis is placed on the fruit and gifts of the Spirit in the life of the Believer. Prayers are said for healing and deliverance for the afflicted as part of the initial exercises for salvation. Services are marked as truly Pentecostal with praise and worship, teaching, exercise of gifts, prayer, testimony, etc."]],
-    ["Ministry of the Holy Spirit", ["We believe in the presence of the person of the Holy Spirit and that the Christian life can be led only with His grace. The new birth is the work of the Holy Spirit, and then the baptism of the Holy Spirit for power to serve and the gifts of the Spirit for building the body of Christ.", "The Holy Spirit helps the individual to develop a Christ-like character, manifest through bearing the fruit of the Spirit. The leading of the Holy Spirit in all spheres of activity in the Church is paramount. Administrative structures and all other church distinctiveness have been by the leading of the Holy Spirit. The Church, through her leadership at all levels, co-operates in obedience."]],
-    ["Leadership Development", ["Leadership development is based on the apostolic foundation. Appointments and callings into leadership positions are based on character and charisma, and the leading of the Holy Spirit.", "Leadership development is from the shop floor, grass root level with members maturing to lead sub-groups, movements, assemblies, districts and areas. Team spirit with talent development shapes teamwork. Ministry is by both clergy and laity."]],
-    ["Church Culture", ["The following distinctive attributes help identify The Church of Pentecost:"], ["Self-supporting attitude", "Faithfulness and integrity", "Distinctiveness in prayer", "Church discipline without fear or favor irrespective of position, race or color of members", "Place of worship based on Spirit and Truth and not necessarily on the Temple", "Fellowship and liberality", "Respect for authority", "Mutual respect and sense of belonging for all members without discrimination based on tribalism, racism or nationality", "Sacrificial service to the church without expecting pecuniary reward", "Total abstinence from alcohol, tobacco and other hard drugs", "Encourage church planting", "Monogamous marriage is enforced as well as chastity before marriage"]],
-    ["Tithes/Offerings", ["Faithfulness in giving offerings and paying tithes to enhance ministry of the Church is emphasized. Periodic teaching on this subject is regarded as very important.", "The church and members depend solely on God as the source of financial supply. Borrowing is not encouraged. Usury amongst members is also not encouraged."]],
-    ["Social Activities", ["The Church believes in communal living with members and supporting one another and participating in communal work. The church may also help the entire community by providing social needs such as health services, schools, agriculture as well as donating to the needy in society."]],
-    ["Holiness of Members and Officers", ["The church upholds holiness of members unto the Lord in all their endeavors (Romans 12:1; Hebrews 12:14)."]],
-    ["Church Discipline", ["(2 Timothy 3:16-17; Hebrews 12:7-11)"], ["Respect for and obedience to authority", "Submission to corrective measures/policies of the Church", "Regular fellowship of saints (Acts 2:42-47; Hebrews 10:25)"]],
-    ["Consistent Bible Teaching (Acts 2:42a)", ["The Church upholds the teaching of sound biblical doctrine and does not tolerate the propagation of wrong/false doctrine. All types of prayer such as thanksgiving; worship (adoration); supplication; intercession (Eph. 6:18-19; 1 Tim. 2:1-2)."]]
+    [
+      "Evangelism",
+      [
+        "It is the presentation of Jesus Christ in the power of the Holy Spirit with the view that people will come and trust Jesus as Saviour and Lord and serve him in the fellowship of the Church. Evangelism is the responsibility of every Church member. It is the prime duty of every believer to share his/her faith after conversion. The scope of evangelism initially began in Ghana, extending to Africa and to the whole world. Evangelism is mission-oriented; farmers, women, artisans, fishermen, intellectuals, etc. go out into other countries, preach Christ, open churches and call in ministry to pastors. Besides, as was the practice of the founder, Pastor James McKeown, we respond to calls to missions as led by the Spirit of the Lord."
+      ]
+    ],
+    [
+      "Discipleship",
+      [
+        "Discipleship is training believers to be like Christ. The emphasis is on holiness, righteousness, faithfulness, honesty, sincerity, humility, prayerfulness and the leading of disciplined and responsible lives. This is done at the level of individuals, where every member takes responsibility to disciple their new converts, as well as through church/corporate based systematic teaching, and on the job training.",
+        "This teaching emphasizes the four-square gospel, which is Christ-centered: i.e. Jesus the Saviour, Healer, Baptizer and Soon Coming King; the Tenets of the Church; Bible reading/study and scripture memorization and application of the word to life situations."
+      ]
+    ],
+    [
+      "Ministry Excellence",
+      [
+        "We seek to honor God who gave His best (the Saviour) by maintaining a high standard of excellence in all our ministries and activities (Colossians 3:23-24)."
+      ]
+    ],
+    [
+      "Prayer",
+      [
+        "Some of the normal practices are regular prayer for the Holy Spirit baptism with initial evidence of speaking in tongues. Emphasis is placed on the fruit and gifts of the Spirit in the life of the Believer. Prayers are said for healing and deliverance for the afflicted as part of the initial exercises for salvation. Services are marked as truly Pentecostal with praise and worship, teaching, exercise of gifts, prayer, testimony, etc."
+      ]
+    ],
+    [
+      "Ministry of the Holy Spirit",
+      [
+        "We believe in the presence of the person of the Holy Spirit and that the Christian life can be led only with His grace. The new birth is the work of the Holy Spirit, and then the baptism of the Holy Spirit for power to serve and the gifts of the Spirit for building the body of Christ.",
+        "The Holy Spirit helps the individual to develop a Christ-like character, manifest through bearing the fruit of the Spirit. The leading of the Holy Spirit in all spheres of activity in the Church is paramount. Administrative structures and all other church distinctiveness have been by the leading of the Holy Spirit. The Church, through her leadership at all levels, co-operates in obedience."
+      ]
+    ],
+    [
+      "Leadership Development",
+      [
+        "Leadership development is based on the apostolic foundation. Appointments and callings into leadership positions are based on character and charisma, and the leading of the Holy Spirit.",
+        "Leadership development is from the shop floor, grass root level with members maturing to lead sub-groups, movements, assemblies, districts and areas. Team spirit with talent development shapes teamwork. Ministry is by both clergy and laity."
+      ]
+    ],
+    [
+      "Church Culture",
+      [
+        "The following distinctive attributes help identify The Church of Pentecost:"
+      ],
+      [
+        "Self-supporting attitude",
+        "Faithfulness and integrity",
+        "Distinctiveness in prayer",
+        "Church discipline without fear or favor irrespective of position, race or color of members",
+        "Place of worship based on Spirit and Truth and not necessarily on the Temple",
+        "Fellowship and liberality",
+        "Respect for authority",
+        "Mutual respect and sense of belonging for all members without discrimination based on tribalism, racism or nationality",
+        "Sacrificial service to the church without expecting pecuniary reward",
+        "Total abstinence from alcohol, tobacco and other hard drugs",
+        "Encourage church planting",
+        "Monogamous marriage is enforced as well as chastity before marriage"
+      ]
+    ],
+    [
+      "Tithes/Offerings",
+      [
+        "Faithfulness in giving offerings and paying tithes to enhance ministry of the Church is emphasized. Periodic teaching on this subject is regarded as very important.",
+        "The church and members depend solely on God as the source of financial supply. Borrowing is not encouraged. Usury amongst members is also not encouraged."
+      ]
+    ],
+    [
+      "Social Activities",
+      [
+        "The Church believes in communal living with members and supporting one another and participating in communal work. The church may also help the entire community by providing social needs such as health services, schools, agriculture as well as donating to the needy in society."
+      ]
+    ],
+    [
+      "Holiness of Members and Officers",
+      [
+        "The church upholds holiness of members unto the Lord in all their endeavors (Romans 12:1; Hebrews 12:14)."
+      ]
+    ],
+    [
+      "Church Discipline",
+      [
+        "(2 Timothy 3:16-17; Hebrews 12:7-11)"
+      ],
+      [
+        "Respect for and obedience to authority",
+        "Submission to corrective measures/policies of the Church",
+        "Regular fellowship of saints (Acts 2:42-47; Hebrews 10:25)"
+      ]
+    ],
+    [
+      "Consistent Bible Teaching (Acts 2:42a)",
+      [
+        "The Church upholds the teaching of sound biblical doctrine and does not tolerate the propagation of wrong/false doctrine. All types of prayer such as thanksgiving; worship (adoration); supplication; intercession (Eph. 6:18-19; 1 Tim. 2:1-2)."
+      ]
+    ]
+  ],
+  "historySummary": "The Church of Pentecost started in a small way. Its beginnings are linked to the ministry of Pastor James McKeown (1900-1989), an Irish missionary sent by the Apostolic Church, Bradford, UK, to the Gold Coast (now Ghana) in 1937. On August 1, 1962, the church took the name The Church of Pentecost.",
+  "history": [
+    "The Church of Pentecost, like most great institutions, started in a small way. The Church's beginnings are linked to the ministry of Pastor James McKeown (1900-1989), an Irish missionary sent by the Apostolic Church, Bradford, United Kingdom (UK), to the then Gold Coast (now Ghana) in 1937 to help a group of believers of the Apostolic Faith led by Rev. Peter Newman, who later became the founder of Christ Apostolic Church, in a town called Asamankese.",
+    "Due to doctrinal differences based on divine healing, the group split in 1939 into the Christ Apostolic Church and the Apostolic Church, Gold Coast. The latter saw great expansion under Pastor James McKeown. In 1953, a constitutional crisis led to the founding of the Gold Coast Apostolic Church, led by Pastor James McKeown.",
+    "On the attainment of independence by the country in 1957 and following the change of its name to Ghana, the Gold Coast Apostolic Church was renamed the Ghana Apostolic Church. The split in 1953 did not end the crisis. New conflicts compelled the then President of the Republic of Ghana, His Excellency Dr Kwame Nkrumah, to advise the leadership of the Ghana Apostolic Church to adopt a new name in order to foster peace and harmony on the Pentecostal front. Therefore, on August 1, 1962, the new name, The Church of Pentecost, legally replaced the Ghana Apostolic Church.",
+    "The Church of Pentecost has since seen tremendous growth under various leaders."
   ]
 }

@@ -324,7 +324,18 @@ h2.page-title:last-of-type { color: var(--ink); }
 .search-results mark { background: #fff3a6; }
 
 /* Tablet and phone */
+.tile-img-top { object-position: center 20%; }
+.history { display: grid; grid-template-columns: 420px 1fr; gap: 60px; align-items: start; padding-top: 80px; padding-bottom: 40px; max-width: 1180px; }
+.history-photo { margin: 0; }
+.history-photo img { width: 100%; height: auto; display: block; box-shadow: 0 10px 30px rgba(10,26,127,.18); }
+.history-photo figcaption { font-size: 14px; color: #555; margin-top: 10px; text-align: center; font-style: italic; }
+.history-text .section-title { text-align: left; }
+.history-text .eyebrow { text-align: left; }
+.history-text p:not(.eyebrow) { font-size: 16px; line-height: 1.8; margin: 0 0 16px; }
+
 @media (max-width: 1100px) {
+  .history { grid-template-columns: 1fr; gap: 30px; }
+  .history-photo { max-width: 460px; margin: 0 auto; }
   .footer-main { grid-template-columns: 1fr 1fr 1fr; }
   .footer-about { grid-column: 1 / -1; }
   .menu-toggle { display: block; }
