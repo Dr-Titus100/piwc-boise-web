@@ -3,6 +3,12 @@
 // Edit church details in src/data/site.json and page text in src/pages/.
 import { readFileSync, writeFileSync, mkdirSync, cpSync, rmSync, existsSync } from "node:fs";
 import { join, dirname } from "node:path";
+import { createHash } from "node:crypto";
+
+// A short content hash on the CSS and JS links, so browsers fetch the new files after each update.
+const ver = (f) => createHash("sha1").update(readFileSync(f)).digest("hex").slice(0, 8);
+const CSS_VER = ver("assets/css/style.css");
+const JS_VER = ver("assets/js/main.js");
 
 const OUT = "_site";
 const site = JSON.parse(readFileSync("src/data/site.json", "utf8"));
@@ -209,6 +215,8 @@ function render(tpl, page, root) {
     form_action: esc(site.formEndpoint || ""),
     give_url: esc(site.giveUrl || `${root}donations.html`),
     year: String(new Date().getFullYear()),
+    css_ver: CSS_VER,
+    js_ver: JS_VER,
     footer_image: esc(site.footerImage),
     footer_tagline: esc(site.footerTagline),
     hours_line: site.officeHours ? esc(site.officeHours) : "Coming soon",
