@@ -216,6 +216,8 @@ function render(tpl, page, root) {
     give_url: esc(site.giveUrl || `${root}donations.html`),
     year: String(new Date().getFullYear()),
     css_ver: CSS_VER,
+    b_history_summary: esc(beliefs.historySummary),
+    b_history: paras(beliefs.history),
     js_ver: JS_VER,
     footer_image: esc(site.footerImage),
     footer_tagline: esc(site.footerTagline),
