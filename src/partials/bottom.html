@@ -1,20 +1,36 @@
 </main>
-<footer class="site-footer">
-  <div class="wrap footer-inner">
-    <a class="brand brand-light" href="{{root}}index.html">
-      <img src="{{root}}{{logo}}" alt="" width="40" height="40">
-      <span>{{logoLine1}}<br>{{logoLine2}}</span>
-    </a>
-    <div class="footer-right">
-      <ul class="footer-links">
+<footer class="site-footer" style="--footer-img: url('{{footer_image}}')">
+  <div class="wrap footer-main">
+    <div class="footer-about">
+      <a class="brand" href="{{root}}index.html">
+        <img src="{{root}}{{logo}}" alt="" width="56" height="56">
+        <span>{{logoLine1}}<br>{{logoLine2}}</span>
+      </a>
+      <p class="footer-tagline">{{footer_tagline}}</p>
+      <div class="footer-social">{{topbar_icons}}</div>
+    </div>
+    <nav class="footer-col" aria-label="Quick links">
+      <h2>Quick Links</h2>
+      <ul>{{quick_links}}</ul>
+    </nav>
+    <nav class="footer-col" aria-label="Other links">
+      <h2>Other Links</h2>
+      <ul>{{other_links}}</ul>
+    </nav>
+    <div class="footer-col footer-touch">
+      <h2>Get In Touch</h2>
+      <p>{{address1}}<br>{{address2}}</p>
+      <p>Email: {{email_short}}<br>Phone: {{phone_short}}<br>Hours: {{hours_line}}</p>
+    </div>
+  </div>
+  <div class="footer-bar">
+    <div class="wrap footer-bar-inner">
+      <p>&copy; {{year}} The Church of Pentecost PIWC Boise. All rights reserved.</p>
+      <ul class="footer-legal">
         <li><a href="{{root}}terms.html">Terms &amp; Conditions</a></li>
         <li><a href="{{root}}privacy.html">Privacy Policy</a></li>
         <li><a href="{{root}}accessibility.html">Accessibility Statement</a></li>
       </ul>
-      <div class="footer-bottom">
-        <p>&copy;{{year}} by {{logoLine1}} {{logoLine2}}.</p>
-        <div class="footer-social">{{social_icons}}</div>
-      </div>
     </div>
   </div>
 </footer>

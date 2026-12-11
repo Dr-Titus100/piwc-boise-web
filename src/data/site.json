@@ -286,5 +286,22 @@
       "cat": "Outreach",
       "image": "https://images.unsplash.com/photo-1750284743518-43fab73cca20?auto=format&fit=crop&w=900&q=70"
     }
-  ]
+  ],
+  "otherLinks": [
+    [
+      "PBS Website",
+      "http://pbseminary.org/"
+    ],
+    [
+      "COP USA Website",
+      "https://www.copusa.org/"
+    ],
+    [
+      "COP HQ Website",
+      "https://thecophq.org/"
+    ]
+  ],
+  "officeHours": "",
+  "footerTagline": "We are a Bible-believing church.",
+  "footerImage": "https://images.unsplash.com/photo-1507692049790-de58290a4334?auto=format&fit=crop&w=1800&q=60"
 }

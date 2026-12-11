@@ -104,6 +104,25 @@ function socialIcons(cls) {
     .join("");
 }
 
+const QUICK = [
+  ["home", "Home", "index.html"],
+  ["about", "About", "about.html"],
+  ["ministries", "Ministries", "ministries.html"],
+  ["leadership", "Leadership", "leadership.html"],
+  ["media", "Media", "media.html"],
+  ["visit", "Visit", "visit.html"],
+  ["contact", "Contact", "index.html#contact"],
+];
+
+function quickLinks(active, root) {
+  return QUICK.map(([key, label, href]) =>
+    `<li><a href="${root}${href}"${key === active ? ' class="current" aria-current="page"' : ""}>${label}</a></li>`).join("");
+}
+
+function otherLinks() {
+  return site.otherLinks.map(([label, url]) => `<li><a href="${esc(url)}" target="_blank" rel="noopener">${esc(label)}</a></li>`).join("");
+}
+
 function nav(active, root) {
   return NAV.map(([key, label, href]) =>
     `<li><a href="${root}${href}"${key === active ? ' class="active" aria-current="page"' : ""}>${label}</a></li>`).join("");
@@ -159,6 +178,8 @@ function render(tpl, page, root) {
     title: page.nav === "home" ? site.name : `${page.title} | ${site.name}`,
     description: site.description,
     nav: nav(page.nav, root),
+    quick_links: quickLinks(page.nav, root),
+    other_links: otherLinks(),
     social_icons: socialIcons("social"),
     events_cards: eventCards(root),
     pastors: pastors(),
@@ -188,6 +209,9 @@ function render(tpl, page, root) {
     form_action: esc(site.formEndpoint || ""),
     give_url: esc(site.giveUrl || `${root}donations.html`),
     year: String(new Date().getFullYear()),
+    footer_image: esc(site.footerImage),
+    footer_tagline: esc(site.footerTagline),
+    hours_line: site.officeHours ? esc(site.officeHours) : "Coming soon",
     event_title: esc(ev.title),
     event_when: esc(ev.when),
     event_where: esc(ev.where),
