@@ -24,7 +24,7 @@ Then open http://localhost:8000.
 ## Common updates
 
 - **Address, phone, email:** edit `address1`, `address2`, `mapQuery`, `phone` and `email` in `site.json`.
-- **Logo:** save the official emblem as `assets/img/logo.png` and change `logo` in `site.json` to `assets/img/logo.png`.
+- **Logo:** the official emblem is `assets/img/logo.png`, and `assets/img/favicon.png` is the browser tab icon.
 - **Photos:** save them in `assets/img/` and point the `src` (or the `image` in `site.json`) at them, for example `assets/img/sunday.jpg`. The current photos are free Unsplash placeholders.
 - **Leaders:** fill in `name`, `role` and add `"photo": "assets/img/elder-name.jpg"` for each person in `pastors` and `leaders`.
 - **Sermons:** put YouTube links in `latestSermon.url` and each item in `sermons`.
